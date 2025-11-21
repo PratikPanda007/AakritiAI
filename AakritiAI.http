@@ -1,0 +1,6 @@
+@AakritiAI_HostAddress = http://localhost:5103
+
+GET {{AakritiAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
